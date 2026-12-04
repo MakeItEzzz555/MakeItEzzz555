@@ -1842,8 +1842,13 @@
   ],
   [
    "2026-12-03",
-   0,
+   2,
    4
+  ],
+  [
+   "2026-12-04",
+   2,
+   5
   ]
  ],
  "followers": 35,
@@ -1871,7 +1876,7 @@
   },
   "MakeItEzzz555": {
    "license": null,
-   "pushed": "2026-12-02",
+   "pushed": "2026-12-03",
    "stars": 1
   },
   "MovFlix": {
@@ -2057,15 +2062,15 @@
  },
  "stars": 116,
  "summary": {
-  "current": 0,
-  "current_from": null,
+  "current": 2,
+  "current_from": "2026-12-03",
   "longest": 20,
   "longest_from": "2026-10-14",
   "longest_to": "2026-11-02",
-  "month": 0,
-  "today": 0,
-  "window": 1379,
-  "year": 1379
+  "month": 4,
+  "today": 2,
+  "window": 1383,
+  "year": 1383
  },
- "updated": "2026-12-03"
+ "updated": "2026-12-04"
 }
