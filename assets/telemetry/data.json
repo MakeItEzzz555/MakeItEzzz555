@@ -1849,6 +1849,11 @@
    "2026-12-04",
    4,
    5
+  ],
+  [
+   "2026-12-05",
+   2,
+   6
   ]
  ],
  "followers": 35,
@@ -2062,15 +2067,15 @@
  },
  "stars": 117,
  "summary": {
-  "current": 2,
+  "current": 3,
   "current_from": "2026-12-03",
   "longest": 20,
   "longest_from": "2026-10-14",
   "longest_to": "2026-11-02",
-  "month": 6,
-  "today": 4,
-  "window": 1385,
-  "year": 1385
+  "month": 8,
+  "today": 2,
+  "window": 1387,
+  "year": 1387
  },
- "updated": "2026-12-04"
+ "updated": "2026-12-05"
 }
