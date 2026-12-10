@@ -1837,11 +1837,16 @@
   ],
   [
    "2026-12-09",
-   5,
+   7,
    3
+  ],
+  [
+   "2026-12-10",
+   0,
+   4
   ]
  ],
- "followers": 36,
+ "followers": 35,
  "public_repos": 41,
  "repos": {
   "AirPTTBridge": {
@@ -1866,7 +1871,7 @@
   },
   "MakeItEzzz555": {
    "license": null,
-   "pushed": "2026-12-08",
+   "pushed": "2026-12-09",
    "stars": 1
   },
   "MovFlix": {
@@ -2057,10 +2062,10 @@
   "longest": 20,
   "longest_from": "2026-10-14",
   "longest_to": "2026-11-02",
-  "month": 21,
-  "today": 5,
-  "window": 1400,
-  "year": 1400
+  "month": 23,
+  "today": 0,
+  "window": 1402,
+  "year": 1402
  },
- "updated": "2026-12-09"
+ "updated": "2026-12-10"
 }
