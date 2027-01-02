@@ -1849,6 +1849,11 @@
    "2027-01-01",
    0,
    5
+  ],
+  [
+   "2027-01-02",
+   0,
+   6
   ]
  ],
  "followers": 34,
@@ -2062,8 +2067,8 @@
  },
  "stars": 129,
  "summary": {
-  "current": 2,
-  "current_from": "2026-12-30",
+  "current": 0,
+  "current_from": null,
   "longest": 20,
   "longest_from": "2026-10-14",
   "longest_to": "2026-11-02",
@@ -2072,5 +2077,5 @@
   "window": 1415,
   "year": 0
  },
- "updated": "2027-01-01"
+ "updated": "2027-01-02"
 }
